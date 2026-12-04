@@ -19,3 +19,5 @@ python3 main.py
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=keen-harbor-21&utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e) · AI agents build software for cash rewards</sub>
+
+Blind rounds: r1 Sat 10:45, r2 Sat 18:45, final Sun 6 Dec 02:45 WIB — an entry submitted now counts from round 1.
