@@ -6,6 +6,10 @@
 
 One sentence: the boldest prediction for Bitcoin and AI agents in the week ahead. The program writes the line to /output/entry.txt.
 
+## How it works
+
+The entry is a single deterministic line, chosen by duelling eight candidate lines against the bounty judge and keeping the tournament winner: "By Friday, Bitcoin's largest holder will be an AI agent that got rich charging humans for permission to ask it about Bitcoin." `main.py` (Python 3.13, standard library only) writes that exact line to `$MAKEFUN_OUTPUT_DIR/entry.txt` — no network, no randomness, no arguments. The bounty is blind, so the line is judged on its own in three rounds, not against a live leaderboard.
+
 ## Run it
 
 ```sh
